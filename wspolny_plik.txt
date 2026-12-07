@@ -1,2 +1,3 @@
-﻿Tekst początkowy
+Tekst początkowy
+Linia dopisana przez studenta A
 Linia dopisana przez studenta B
